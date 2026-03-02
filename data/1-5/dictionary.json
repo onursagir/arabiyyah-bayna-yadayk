@@ -1,0 +1,397 @@
+{
+  "nouns": [
+    {
+      "id": "ارز",
+      "word": "أَرُزٌّ",
+      "translation": "Rice",
+      "singular": "أَرُزٌّ",
+      "plural": "أَرُزٌّ"
+    },
+    {
+      "id": "اولى",
+      "word": "أُولَى",
+      "translation": "First (feminine)",
+      "singular": "أُولَى",
+      "plural": "أُوَلٌ"
+    },
+    {
+      "id": "ثانية",
+      "word": "ثَانِيَةٌ",
+      "translation": "Second (feminine)",
+      "singular": "ثَانِيَةٌ",
+      "plural": "ثَوَانٍ"
+    },
+    {
+      "id": "تمر",
+      "word": "تَمْرٌ",
+      "translation": "Dates",
+      "singular": "تَمْرَةٌ",
+      "plural": "تُمُورٌ"
+    },
+    {
+      "id": "ثالثة",
+      "word": "ثَالِثَةٌ",
+      "translation": "Third (feminine)",
+      "singular": "ثَالِثَةٌ",
+      "plural": "ثَوَالِثُ"
+    },
+    {
+      "id": "ثلاث",
+      "word": "ثَلَاثٌ",
+      "translation": "Three",
+      "singular": "ثَلَاثٌ",
+      "plural": "ثَلَاثَاتٌ"
+    },
+    {
+      "id": "جد",
+      "word": "جِدّاً",
+      "translation": "Very",
+      "singular": "جِدٌّ",
+      "plural": "جِدٌّ"
+    },
+    {
+      "id": "جوعان",
+      "word": "جَوْعَانُ",
+      "translation": "Hungry (male)",
+      "singular": "جَوْعَانُ",
+      "plural": "جِيَاعٌ"
+    },
+    {
+      "id": "حليب",
+      "word": "حَلِيبٌ",
+      "translation": "Milk",
+      "singular": "حَلِيبٌ",
+      "plural": "حَلِيبٌ"
+    },
+    {
+      "id": "خامسة",
+      "word": "خَامِسَةٌ",
+      "translation": "Fifth (feminine)",
+      "singular": "خَامِسَةٌ",
+      "plural": "خَوَامِسُ"
+    },
+    {
+      "id": "خبز",
+      "word": "خُبْزٌ",
+      "translation": "Bread",
+      "singular": "خُبْزٌ",
+      "plural": "أَخْبَازٌ"
+    },
+    {
+      "id": "دجاج",
+      "word": "دَجَاجٌ",
+      "translation": "Chicken",
+      "singular": "دَجَاجَةٌ",
+      "plural": "دَجَاجَاتٌ"
+    },
+    {
+      "id": "رابعة",
+      "word": "رَابِعَةٌ",
+      "translation": "Fourth (feminine)",
+      "singular": "رَابِعَةٌ",
+      "plural": "رَوَابِعُ"
+    },
+    {
+      "id": "زوج",
+      "word": "زَوْجٌ",
+      "translation": "Husband",
+      "singular": "زَوْجٌ",
+      "plural": "أَزْوَاجٌ"
+    },
+    {
+      "id": "زوجة",
+      "word": "زَوْجَةٌ",
+      "translation": "Wife",
+      "singular": "زَوْجَةٌ",
+      "plural": "زَوْجَاتٌ"
+    },
+    {
+      "id": "ستون",
+      "word": "سِتُّونَ",
+      "translation": "Sixty",
+      "singular": "سِتُّونَ",
+      "plural": "سِتُّونَ"
+    },
+    {
+      "id": "سلطة",
+      "word": "سَلَطَةٌ",
+      "translation": "Salad",
+      "singular": "سَلَطَةٌ",
+      "plural": "سَلَطَاتٌ"
+    },
+    {
+      "id": "سمك",
+      "word": "سَمَكٌ",
+      "translation": "Fish",
+      "singular": "سَمَكَةٌ",
+      "plural": "أَسْمَاكٌ"
+    },
+    {
+      "id": "سمين",
+      "word": "سَمِينٌ",
+      "translation": "Fat / Plump",
+      "singular": "سَمِينٌ",
+      "plural": "سِمَانٌ"
+    },
+    {
+      "id": "شاي",
+      "word": "شَايٌ",
+      "translation": "Tea",
+      "singular": "شَايٌ",
+      "plural": "شَايَاتٌ"
+    },
+    {
+      "id": "شراب",
+      "word": "شَرَابٌ",
+      "translation": "Drink / Beverage",
+      "singular": "شَرَابٌ",
+      "plural": "أَشْرِبَةٌ"
+    },
+    {
+      "id": "ضيوف",
+      "word": "ضُيُوفٌ",
+      "translation": "Guests",
+      "singular": "ضَيْفٌ",
+      "plural": "ضُيُوفٌ"
+    },
+    {
+      "id": "طعام",
+      "word": "طَعَامٌ",
+      "translation": "Food",
+      "singular": "طَعَامٌ",
+      "plural": "أَطْعِمَةٌ"
+    },
+    {
+      "id": "عشاء",
+      "word": "عَشَاءٌ",
+      "translation": "Dinner",
+      "singular": "عَشَاءٌ",
+      "plural": "أَعْشِيَةٌ"
+    },
+    {
+      "id": "عفو",
+      "word": "عَفْواً",
+      "translation": "Excuse me / You're welcome",
+      "singular": "عَفْوٌ",
+      "plural": "أَعْفَاءٌ"
+    },
+    {
+      "id": "عنب",
+      "word": "عِنَبٌ",
+      "translation": "Grapes",
+      "singular": "عِنَبَةٌ",
+      "plural": "أَعْنَابٌ"
+    },
+    {
+      "id": "غداء",
+      "word": "غَدَاءٌ",
+      "translation": "Lunch",
+      "singular": "غَدَاءٌ",
+      "plural": "أَغْدِيَةٌ"
+    },
+    {
+      "id": "فاكهة",
+      "word": "فَاكِهَةٌ",
+      "translation": "Fruit",
+      "singular": "فَاكِهَةٌ",
+      "plural": "فَوَاكِهُ"
+    },
+    {
+      "id": "فطور",
+      "word": "فَطُورٌ",
+      "translation": "Breakfast",
+      "singular": "فَطُورٌ",
+      "plural": "أَفْطِرَةٌ"
+    },
+    {
+      "id": "قليل",
+      "word": "قَلِيلٌ",
+      "translation": "Little / Few",
+      "singular": "قَلِيلٌ",
+      "plural": "قَلَائِلُ"
+    },
+    {
+      "id": "قهوة",
+      "word": "قَهْوَةٌ",
+      "translation": "Coffee",
+      "singular": "قَهْوَةٌ",
+      "plural": "قَهَوَاتٌ"
+    },
+    {
+      "id": "كثير",
+      "word": "كَثِيرٌ",
+      "translation": "Many / Much",
+      "singular": "كَثِيرٌ",
+      "plural": "كِثَارٌ"
+    },
+    {
+      "id": "كيل",
+      "word": "كِيلٌ",
+      "translation": "Measure",
+      "singular": "كِيلٌ",
+      "plural": "أَكْيَالٌ"
+    },
+    {
+      "id": "لحم",
+      "word": "لَحْمٌ",
+      "translation": "Meat",
+      "singular": "لَحْمٌ",
+      "plural": "لُحُومٌ"
+    },
+    {
+      "id": "مئة",
+      "word": "مِئَةٌ",
+      "translation": "Hundred",
+      "singular": "مِئَةٌ",
+      "plural": "مِئَاتٌ"
+    },
+    {
+      "id": "ماء",
+      "word": "مَاءٌ",
+      "translation": "Water",
+      "singular": "مَاءٌ",
+      "plural": "مِيَاهٌ"
+    },
+    {
+      "id": "مائدة",
+      "word": "مَائِدَةٌ",
+      "translation": "Dining table",
+      "singular": "مَائِدَةٌ",
+      "plural": "مَوَائِدُ"
+    },
+    {
+      "id": "مسافرة",
+      "word": "مُسَافِرَةٌ",
+      "translation": "Traveler (female)",
+      "singular": "مُسَافِرَةٌ",
+      "plural": "مُسَافِرَاتٌ"
+    },
+    {
+      "id": "مضيفة",
+      "word": "مُضِيفَةٌ",
+      "translation": "Hostess / Flight attendant",
+      "singular": "مُضِيفَةٌ",
+      "plural": "مُضِيفَاتٌ"
+    },
+    {
+      "id": "مطعم",
+      "word": "مَطْعَمٌ",
+      "translation": "Restaurant",
+      "singular": "مَطْعَمٌ",
+      "plural": "مَطَاعِمُ"
+    },
+    {
+      "id": "نا",
+      "word": "نَا",
+      "translation": "Us / Our (Plural pronoun)",
+      "singular": "نَا",
+      "plural": "نَا"
+    },
+    {
+      "id": "نحيف",
+      "word": "نَحِيفٌ",
+      "translation": "Thin / Slim",
+      "singular": "نَحِيفٌ",
+      "plural": "نِحَافٌ"
+    },
+    {
+      "id": "واحدة",
+      "word": "وَاحِدَةٌ",
+      "translation": "One (feminine)",
+      "singular": "وَاحِدَةٌ",
+      "plural": "وَاحِدَاتٌ"
+    },
+    {
+      "id": "وجبات",
+      "word": "وَجَبَاتٌ",
+      "translation": "Meals",
+      "singular": "وَجْبَةٌ",
+      "plural": "وَجَبَاتٌ"
+    },
+    {
+      "id": "وجبة",
+      "word": "وَجْبَةٌ",
+      "translation": "Meal",
+      "singular": "وَجْبَةٌ",
+      "plural": "وَجَبَاتٌ"
+    },
+    {
+      "id": "وزن",
+      "word": "وَزْنٌ",
+      "translation": "Weight",
+      "singular": "وَزْنٌ",
+      "plural": "أَوْزَانٌ"
+    },
+    {
+      "id": "يوم",
+      "word": "يَوْمٌ",
+      "translation": "Day",
+      "singular": "يَوْمٌ",
+      "plural": "أَيَّامٌ"
+    }
+  ],
+  "verbs": [
+    {
+      "id": "اكل",
+      "word": "أَكَلَ",
+      "translation": "To eat",
+      "past": "أَكَلَ",
+      "present": "يَأْكُلُ",
+      "order": "كُلْ",
+      "masdar": "أَكْلٌ"
+    },
+    {
+      "id": "جلس",
+      "word": "جَلَسَ",
+      "translation": "To sit",
+      "past": "جَلَسَ",
+      "present": "يَجْلِسُ",
+      "order": "اِجْلِسْ",
+      "masdar": "جُلُوسٌ"
+    },
+    {
+      "id": "شرب",
+      "word": "شَرِبَ",
+      "translation": "To drink",
+      "past": "شَرِبَ",
+      "present": "يَشْرَبُ",
+      "order": "اِشْرَبْ",
+      "masdar": "شُرْبٌ"
+    },
+    {
+      "id": "طلب",
+      "word": "طَلَبَ",
+      "translation": "To request / To order",
+      "past": "طَلَبَ",
+      "present": "يَطْلُبُ",
+      "order": "اُطْلُبْ",
+      "masdar": "طَلَبٌ"
+    },
+    {
+      "id": "فضل",
+      "word": "فَضَّلَ",
+      "translation": "To prefer",
+      "past": "فَضَّلَ",
+      "present": "يُفَضِّلُ",
+      "order": "فَضِّلْ",
+      "masdar": "تَفْضِيلٌ"
+    }
+  ],
+  "particles": [
+    {
+      "id": "على",
+      "word": "عَلَى",
+      "translation": "On / Upon"
+    },
+    {
+      "id": "لا",
+      "word": "لَا",
+      "translation": "Do not (Prohibitive)"
+    },
+    {
+      "id": "لماذا",
+      "word": "لِمَاذَا",
+      "translation": "Why"
+    }
+  ]
+}

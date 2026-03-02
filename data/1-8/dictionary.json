@@ -1,0 +1,214 @@
+{
+  "nouns": [
+    {
+      "id": "اطفال",
+      "word": "أَطْفَالٌ",
+      "translation": "Children",
+      "singular": "طِفْلٌ",
+      "plural": "أَطْفَالٌ"
+    },
+    {
+      "id": "تمريض",
+      "word": "تَمْرِيضٌ",
+      "translation": "Nursing",
+      "singular": "تَمْرِيضٌ",
+      "plural": "تَمْرِيضَاتٌ"
+    },
+    {
+      "id": "حادية عشرة",
+      "word": "حَادِيَةَ عَشْرَةَ",
+      "translation": "Eleventh (feminine)",
+      "singular": "حَادِيَةَ عَشْرَةَ",
+      "plural": "حَوَادِيَ عَشْرَةَ"
+    },
+    {
+      "id": "ساعات",
+      "word": "سَاعَاتٌ",
+      "translation": "Hours / Watches",
+      "singular": "سَاعَةٌ",
+      "plural": "سَاعَاتٌ"
+    },
+    {
+      "id": "ساعة الة",
+      "word": "سَاعَةٌ (آلَةٌ)",
+      "translation": "Watch / Clock (instrument)",
+      "singular": "سَاعَةٌ",
+      "plural": "سَاعَاتٌ"
+    },
+    {
+      "id": "ساعة وقت",
+      "word": "سَاعَةٌ (وَقْتٌ)",
+      "translation": "Hour (time)",
+      "singular": "سَاعَةٌ",
+      "plural": "سَاعَاتٌ"
+    },
+    {
+      "id": "شركة",
+      "word": "شَرِكَةٌ",
+      "translation": "Company",
+      "singular": "شَرِكَةٌ",
+      "plural": "شَرِكَاتٌ"
+    },
+    {
+      "id": "صيدلة",
+      "word": "صَيْدَلَةٌ",
+      "translation": "Pharmacy (field of study)",
+      "singular": "صَيْدَلَةٌ",
+      "plural": "صَيْدَلِيَّاتٌ"
+    },
+    {
+      "id": "صيدلي",
+      "word": "صَيْدَلِيٌّ",
+      "translation": "Pharmacist",
+      "singular": "صَيْدَلِيٌّ",
+      "plural": "صَيَادِلَةٌ"
+    },
+    {
+      "id": "طب",
+      "word": "طِبٌّ",
+      "translation": "Medicine (field)",
+      "singular": "طِبٌّ",
+      "plural": "عُلُومُ الطِّبِّ"
+    },
+    {
+      "id": "طبيب",
+      "word": "طَبِيبٌ",
+      "translation": "Doctor / Physician",
+      "singular": "طَبِيبٌ",
+      "plural": "أَطِبَّاءُ"
+    },
+    {
+      "id": "طفل",
+      "word": "طِفْلٌ",
+      "translation": "Child",
+      "singular": "طِفْلٌ",
+      "plural": "أَطْفَالٌ"
+    },
+    {
+      "id": "طلاب",
+      "word": "طُلَّابٌ",
+      "translation": "Students",
+      "singular": "طَالِبٌ",
+      "plural": "طُلَّابٌ"
+    },
+    {
+      "id": "طيار",
+      "word": "طَيَّارٌ",
+      "translation": "Pilot",
+      "singular": "طَيَّارٌ",
+      "plural": "طَيَّارُونَ"
+    },
+    {
+      "id": "طيران",
+      "word": "طَيَرَانٌ",
+      "translation": "Aviation / Flying",
+      "singular": "طَيَرَانٌ",
+      "plural": "طَيَرَانَاتٌ"
+    },
+    {
+      "id": "عمل",
+      "word": "عَمَلٌ",
+      "translation": "Work / Job",
+      "singular": "عَمَلٌ",
+      "plural": "أَعْمَالٌ"
+    },
+    {
+      "id": "كلية التمريض",
+      "word": "كُلِّيَّةُ التَّمْرِيضِ",
+      "translation": "Faculty of Nursing",
+      "singular": "كُلِّيَّةُ التَّمْرِيضِ",
+      "plural": "كُلِّيَّاتُ التَّمْرِيضِ"
+    },
+    {
+      "id": "كلية الصيدلة",
+      "word": "كُلِّيَّةُ الصَّيْدَلَةِ",
+      "translation": "Faculty of Pharmacy",
+      "singular": "كُلِّيَّةُ الصَّيْدَلَةِ",
+      "plural": "كُلِّيَّاتُ الصَّيْدَلَةِ"
+    },
+    {
+      "id": "كلية الطيران",
+      "word": "كُلِّيَّةُ الطَّيَرَانِ",
+      "translation": "Faculty of Aviation",
+      "singular": "كُلِّيَّةُ الطَّيَرَانِ",
+      "plural": "كُلِّيَّاتُ الطَّيَرَانِ"
+    },
+    {
+      "id": "كلية الهندسة",
+      "word": "كُلِّيَّةُ الهَنْدَسَةِ",
+      "translation": "Faculty of Engineering",
+      "singular": "كُلِّيَّةُ الهَنْدَسَةِ",
+      "plural": "كُلِّيَّاتُ الهَنْدَسَةِ"
+    },
+    {
+      "id": "مرحلة",
+      "word": "مَرْحَلَةٌ",
+      "translation": "Stage / Phase",
+      "singular": "مَرْحَلَةٌ",
+      "plural": "مَرَاحِلُ"
+    },
+    {
+      "id": "مرحلة ابتدائية",
+      "word": "مَرْحَلَةٌ اِبْتِدَائِيَّةٌ",
+      "translation": "Primary stage / Elementary level",
+      "singular": "مَرْحَلَةٌ اِبْتِدَائِيَّةٌ",
+      "plural": "مَرَاحِلُ اِبْتِدَائِيَّةٌ"
+    },
+    {
+      "id": "مرحلة متوسطة",
+      "word": "مَرْحَلَةٌ مُتَوَسِّطَةٌ",
+      "translation": "Middle stage / Intermediate level",
+      "singular": "مَرْحَلَةٌ مُتَوَسِّطَةٌ",
+      "plural": "مَرَاحِلُ مُتَوَسِّطَةٌ"
+    },
+    {
+      "id": "مستشفى",
+      "word": "مُسْتَشْفًى",
+      "translation": "Hospital",
+      "singular": "مُسْتَشْفًى",
+      "plural": "مُسْتَشْفَيَاتٌ"
+    },
+    {
+      "id": "ممرض",
+      "word": "مُمَرِّضٌ",
+      "translation": "Nurse (male)",
+      "singular": "مُمَرِّضٌ",
+      "plural": "مُمَرِّضُونَ"
+    },
+    {
+      "id": "مهنة",
+      "word": "مِهْنَةٌ",
+      "translation": "Profession / Occupation",
+      "singular": "مِهْنَةٌ",
+      "plural": "مِهَنٌ"
+    },
+    {
+      "id": "هندسة",
+      "word": "هَنْدَسَةٌ",
+      "translation": "Engineering",
+      "singular": "هَنْدَسَةٌ",
+      "plural": "هَنْدَسَاتٌ"
+    }
+  ],
+  "verbs": [
+    {
+      "id": "احب",
+      "word": "أَحَبَّ",
+      "translation": "To love / To like",
+      "past": "أَحَبَّ",
+      "present": "يُحِبُّ",
+      "order": "أَحْبِبْ",
+      "masdar": "حُبٌّ"
+    },
+    {
+      "id": "درس",
+      "word": "دَرَّسَ",
+      "translation": "To teach",
+      "past": "دَرَّسَ",
+      "present": "يُدَرِّسُ",
+      "order": "دَرِّسْ",
+      "masdar": "تَدْرِيسٌ"
+    }
+  ],
+  "particles": []
+}

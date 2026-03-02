@@ -1,0 +1,307 @@
+{
+  "nouns": [
+    {
+      "id": "اب",
+      "word": "أَبٌ",
+      "translation": "Father",
+      "singular": "أَبٌ",
+      "plural": "آبَاءٌ"
+    },
+    {
+      "id": "ابن",
+      "word": "ابْنٌ",
+      "translation": "Son",
+      "singular": "ابْنٌ",
+      "plural": "أَبْنَاءٌ"
+    },
+    {
+      "id": "ابنة",
+      "word": "ابْنَةٌ",
+      "translation": "Daughter",
+      "singular": "ابْنَةٌ",
+      "plural": "بَنَاتٌ"
+    },
+    {
+      "id": "اذان",
+      "word": "أَذَانٌ",
+      "translation": "Call to prayer",
+      "singular": "أَذَانٌ",
+      "plural": "آذَانٌ"
+    },
+    {
+      "id": "اسرة",
+      "word": "أُسْرَةٌ",
+      "translation": "Family",
+      "singular": "أُسْرَةٌ",
+      "plural": "أُسَرٌ"
+    },
+    {
+      "id": "ام",
+      "word": "أُمٌّ",
+      "translation": "Mother",
+      "singular": "أُمٌّ",
+      "plural": "أُمَّهَاتٌ"
+    },
+    {
+      "id": "اولاد",
+      "word": "أَوْلَادٌ",
+      "translation": "Children / Boys",
+      "singular": "وَلَدٌ",
+      "plural": "أَوْلَادٌ"
+    },
+    {
+      "id": "تسعة",
+      "word": "تِسْعَةٌ",
+      "translation": "Nine",
+      "singular": "تِسْعَةٌ",
+      "plural": "-"
+    },
+    {
+      "id": "ثمانية",
+      "word": "ثَمَانِيَةٌ",
+      "translation": "Eight",
+      "singular": "ثَمَانِيَةٌ",
+      "plural": "-"
+    },
+    {
+      "id": "جد",
+      "word": "جَدٌّ",
+      "translation": "Grandfather",
+      "singular": "جَدٌّ",
+      "plural": "أَجْدَادٌ"
+    },
+    {
+      "id": "جدة",
+      "word": "جَدَّةٌ",
+      "translation": "Grandmother",
+      "singular": "جَدَّةٌ",
+      "plural": "جَدَّاتٌ"
+    },
+    {
+      "id": "حمام",
+      "word": "حَمَّامٌ",
+      "translation": "Bathroom",
+      "singular": "حَمَّامٌ",
+      "plural": "حَمَّامَاتٌ"
+    },
+    {
+      "id": "الرسول",
+      "word": "الرَّسُولُ",
+      "translation": "The Messenger",
+      "singular": "الرَّسُولُ",
+      "plural": "الرُّسُلُ"
+    },
+    {
+      "id": "سبعة",
+      "word": "سَبْعَةٌ",
+      "translation": "Seven",
+      "singular": "سَبْعَةٌ",
+      "plural": "-"
+    },
+    {
+      "id": "ستة",
+      "word": "سِتَّةٌ",
+      "translation": "Six",
+      "singular": "سِتَّةٌ",
+      "plural": "-"
+    },
+    {
+      "id": "شجرة",
+      "word": "شَجَرَةٌ",
+      "translation": "Tree",
+      "singular": "شَجَرَةٌ",
+      "plural": "أَشْجَارٌ"
+    },
+    {
+      "id": "صورة",
+      "word": "صُورَةٌ",
+      "translation": "Picture / Image",
+      "singular": "صُورَةٌ",
+      "plural": "صُوَرٌ"
+    },
+    {
+      "id": "طالب",
+      "word": "طَالِبٌ",
+      "translation": "Student (male)",
+      "singular": "طَالِبٌ",
+      "plural": "طُلَّابٌ"
+    },
+    {
+      "id": "عشرة",
+      "word": "عَشَرَةٌ",
+      "translation": "Ten",
+      "singular": "عَشَرَةٌ",
+      "plural": "-"
+    },
+    {
+      "id": "عم",
+      "word": "عَمٌّ",
+      "translation": "Paternal uncle",
+      "singular": "عَمٌّ",
+      "plural": "أَعْمَامٌ"
+    },
+    {
+      "id": "عمة",
+      "word": "عَمَّةٌ",
+      "translation": "Paternal aunt",
+      "singular": "عَمَّةٌ",
+      "plural": "عَمَّاتٌ"
+    },
+    {
+      "id": "غرفة",
+      "word": "غُرْفَةٌ",
+      "translation": "Room",
+      "singular": "غُرْفَةٌ",
+      "plural": "غُرَفٌ"
+    },
+    {
+      "id": "الفجر",
+      "word": "الفَجْرُ",
+      "translation": "Dawn / Fajr prayer",
+      "singular": "الفَجْرُ",
+      "plural": "-"
+    },
+    {
+      "id": "القران",
+      "word": "القُرْآنُ",
+      "translation": "The Quran",
+      "singular": "القُرْآنُ",
+      "plural": "-"
+    },
+    {
+      "id": "مسجد",
+      "word": "مَسْجِدٌ",
+      "translation": "Mosque",
+      "singular": "مَسْجِدٌ",
+      "plural": "مَسَاجِدُ"
+    },
+    {
+      "id": "مصلى",
+      "word": "مُصَلَّى",
+      "translation": "Prayer room / Prayer area",
+      "singular": "مُصَلَّى",
+      "plural": "مُصَلَّيَاتٌ"
+    },
+    {
+      "id": "معطف",
+      "word": "مِعْطَفٌ",
+      "translation": "Coat",
+      "singular": "مِعْطَفٌ",
+      "plural": "مَعَاطِفُ"
+    },
+    {
+      "id": "معلمة",
+      "word": "مُعَلِّمَةٌ",
+      "translation": "Teacher (female)",
+      "singular": "مُعَلِّمَةٌ",
+      "plural": "مُعَلِّمَاتٌ"
+    },
+    {
+      "id": "نظارة",
+      "word": "نَظَّارَةٌ",
+      "translation": "Glasses",
+      "singular": "نَظَّارَةٌ",
+      "plural": "نَظَّارَاتٌ"
+    },
+    {
+      "id": "والد",
+      "word": "وَالِدٌ",
+      "translation": "Father",
+      "singular": "وَالِدٌ",
+      "plural": "وَالِدُونَ"
+    },
+    {
+      "id": "والدة",
+      "word": "وَالِدَةٌ",
+      "translation": "Mother",
+      "singular": "وَالِدَةٌ",
+      "plural": "وَالِدَاتٌ"
+    }
+  ],
+  "verbs": [
+    {
+      "id": "توضا",
+      "word": "تَوَضَّأَ / يَتَوَضَّأُ",
+      "translation": "To perform ablution",
+      "past": "تَوَضَّأَ",
+      "present": "يَتَوَضَّأُ",
+      "order": "تَوَضَّأْ",
+      "masdar": "وُضُوءٌ"
+    },
+    {
+      "id": "صلى",
+      "word": "صَلَّى / يُصَلِّي",
+      "translation": "To pray",
+      "past": "صَلَّى",
+      "present": "يُصَلِّي",
+      "order": "صَلِّ",
+      "masdar": "صَلَاةٌ"
+    },
+    {
+      "id": "قرا",
+      "word": "قَرَأَ / يَقْرَأُ",
+      "translation": "To read",
+      "past": "قَرَأَ",
+      "present": "يَقْرَأُ",
+      "order": "اِقْرَأْ",
+      "masdar": "قِرَاءَةٌ"
+    }
+  ],
+  "particles": [
+    {
+      "id": "الله اكبر",
+      "word": "اللَّهُ أَكْبَرُ",
+      "translation": "Allah is the greatest"
+    },
+    {
+      "id": "الى",
+      "word": "إِلَى",
+      "translation": "To"
+    },
+    {
+      "id": "اين",
+      "word": "أَيْنَ",
+      "translation": "Where"
+    },
+    {
+      "id": "صلى الله عليه وسلم",
+      "word": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+      "translation": "Peace and blessings of Allah be upon him"
+    },
+    {
+      "id": "في",
+      "word": "فِي",
+      "translation": "In"
+    },
+    {
+      "id": "ما شاء الله",
+      "word": "مَا شَاءَ اللَّهُ !",
+      "translation": "As Allah willed / Mashallah"
+    },
+    {
+      "id": "من",
+      "word": "مَنْ ؟",
+      "translation": "Who"
+    },
+    {
+      "id": "ه",
+      "word": "ـهُ (هاء الغائب)",
+      "translation": "Him / His (attached pronoun)"
+    },
+    {
+      "id": "ها",
+      "word": "ـهَا (هاء الغائبة)",
+      "translation": "Her / Hers (attached pronoun)"
+    },
+    {
+      "id": "هيا بنا",
+      "word": "هَيَّا بِنَا",
+      "translation": "Let's go"
+    },
+    {
+      "id": "يا",
+      "word": "يَا ( النِّدَاء )",
+      "translation": "O (Calling particle)"
+    }
+  ]
+}

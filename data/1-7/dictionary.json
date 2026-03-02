@@ -1,0 +1,315 @@
+{
+  "nouns": [
+    {
+      "id": "اختبارات",
+      "word": "اخْتِبَارَاتٌ",
+      "translation": "Tests / Exams",
+      "singular": "اخْتِبَارٌ",
+      "plural": "اخْتِبَارَاتٌ"
+    },
+    {
+      "id": "اسبوع",
+      "word": "أُسْبُوعٌ",
+      "translation": "Week",
+      "singular": "أُسْبُوعٌ",
+      "plural": "أَسَابِيعُ"
+    },
+    {
+      "id": "استراحة",
+      "word": "اسْتِرَاحَةٌ",
+      "translation": "Break / Rest",
+      "singular": "اسْتِرَاحَةٌ",
+      "plural": "اسْتِرَاحَاتٌ"
+    },
+    {
+      "id": "اشهر",
+      "word": "أَشْهُرٌ",
+      "translation": "Months",
+      "singular": "شَهْرٌ",
+      "plural": "أَشْهُرٌ"
+    },
+    {
+      "id": "الان",
+      "word": "الْآنَ",
+      "translation": "Now",
+      "singular": "الْآنَ",
+      "plural": ""
+    },
+    {
+      "id": "ايام",
+      "word": "أَيَّامٌ",
+      "translation": "Days",
+      "singular": "يَوْمٌ",
+      "plural": "أَيَّامٌ"
+    },
+    {
+      "id": "تاسعة",
+      "word": "تَاسِعَةٌ",
+      "translation": "Ninth (feminine)",
+      "singular": "تَاسِعَةٌ",
+      "plural": "تَاسِعَاتٌ"
+    },
+    {
+      "id": "ثامنة",
+      "word": "ثَامِنَةٌ",
+      "translation": "Eighth (feminine)",
+      "singular": "ثَامِنَةٌ",
+      "plural": "ثَامِنَاتٌ"
+    },
+    {
+      "id": "ثقافة اسلامية",
+      "word": "ثَقَافَةٌ إِسْلَامِيَّةٌ",
+      "translation": "Islamic culture",
+      "singular": "ثَقَافَةٌ إِسْلَامِيَّةٌ",
+      "plural": "ثَقَافَاتٌ إِسْلَامِيَّةٌ"
+    },
+    {
+      "id": "جدول دراسي",
+      "word": "جَدْوَلٌ دِرَاسِيٌّ",
+      "translation": "Study schedule",
+      "singular": "جَدْوَلٌ دِرَاسِيٌّ",
+      "plural": "جَدَاوِلُ دِرَاسِيَّةٌ"
+    },
+    {
+      "id": "حاسوب",
+      "word": "حَاسُوبٌ",
+      "translation": "Computer",
+      "singular": "حَاسُوبٌ",
+      "plural": "حَوَاسِيبُ"
+    },
+    {
+      "id": "حصة",
+      "word": "حِصَّةٌ",
+      "translation": "Class period",
+      "singular": "حِصَّةٌ",
+      "plural": "حِصَصٌ"
+    },
+    {
+      "id": "حصص",
+      "word": "حِصَصٌ",
+      "translation": "Class periods",
+      "singular": "حِصَّةٌ",
+      "plural": "حِصَصٌ"
+    },
+    {
+      "id": "دراسة",
+      "word": "دِرَاسَةٌ",
+      "translation": "Study / Education",
+      "singular": "دِرَاسَةٌ",
+      "plural": "دِرَاسَاتٌ"
+    },
+    {
+      "id": "رمضان",
+      "word": "رَمَضَانُ",
+      "translation": "Ramadan",
+      "singular": "رَمَضَانُ",
+      "plural": "رَمَضَانَاتٌ"
+    },
+    {
+      "id": "رياضيات",
+      "word": "رِيَاضِيَّاتٌ",
+      "translation": "Mathematics",
+      "singular": "رِيَاضِيَّاتٌ",
+      "plural": "رِيَاضِيَّاتٌ"
+    },
+    {
+      "id": "شعبان",
+      "word": "شَعْبَانُ",
+      "translation": "Sha'ban (Islamic month)",
+      "singular": "شَعْبَانُ",
+      "plural": "شَعْبَانَاتٌ"
+    },
+    {
+      "id": "شهر",
+      "word": "شَهْرٌ",
+      "translation": "Month",
+      "singular": "شَهْرٌ",
+      "plural": "أَشْهُرٌ"
+    },
+    {
+      "id": "صف دراسي",
+      "word": "صَفٌّ دِرَاسِيٌّ",
+      "translation": "Classroom / Grade",
+      "singular": "صَفٌّ دِرَاسِيٌّ",
+      "plural": "صُفُوفٌ دِرَاسِيَّةٌ"
+    },
+    {
+      "id": "طويلة",
+      "word": "طَوِيلَةٌ",
+      "translation": "Long / Tall (feminine)",
+      "singular": "طَوِيلَةٌ",
+      "plural": "طَوِيلَاتٌ"
+    },
+    {
+      "id": "عام دراسي",
+      "word": "عَامٌ دِرَاسِيٌّ",
+      "translation": "Academic year",
+      "singular": "عَامٌ دِرَاسِيٌّ",
+      "plural": "أَعْوَامٌ دِرَاسِيَّةٌ"
+    },
+    {
+      "id": "عطلة",
+      "word": "عُطْلَةٌ",
+      "translation": "Holiday / Vacation",
+      "singular": "عُطْلَةٌ",
+      "plural": "عُطْلَاتٌ"
+    },
+    {
+      "id": "علوم",
+      "word": "عُلُومٌ",
+      "translation": "Sciences",
+      "singular": "عِلْمٌ",
+      "plural": "عُلُومٌ"
+    },
+    {
+      "id": "كلية",
+      "word": "كُلِّيَّةٌ",
+      "translation": "College / Faculty",
+      "singular": "كُلِّيَّةٌ",
+      "plural": "كُلِّيَّاتٌ"
+    },
+    {
+      "id": "كلية التربية",
+      "word": "كُلِّيَّةُ التَّرْبِيَةِ",
+      "translation": "Faculty of Education",
+      "singular": "كُلِّيَّةُ التَّرْبِيَةِ",
+      "plural": "كُلِّيَّاتُ التَّرْبِيَةِ"
+    },
+    {
+      "id": "كلية الطب",
+      "word": "كُلِّيَّةُ الطِّبِّ",
+      "translation": "Faculty of Medicine",
+      "singular": "كُلِّيَّةُ الطِّبِّ",
+      "plural": "كُلِّيَّاتُ الطِّبِّ"
+    },
+    {
+      "id": "لغة عربية",
+      "word": "لُغَةٌ عَرَبِيَّةٌ",
+      "translation": "Arabic language",
+      "singular": "لُغَةٌ عَرَبِيَّةٌ",
+      "plural": "لُغَاتٌ عَرَبِيَّةٌ"
+    },
+    {
+      "id": "لوحة",
+      "word": "لَوْحَةٌ",
+      "translation": "Board / Sign / Painting",
+      "singular": "لَوْحَةٌ",
+      "plural": "لَوْحَاتٌ"
+    },
+    {
+      "id": "مختبر",
+      "word": "مُخْتَبَرٌ",
+      "translation": "Laboratory",
+      "singular": "مُخْتَبَرٌ",
+      "plural": "مُخْتَبَرَاتٌ"
+    },
+    {
+      "id": "مدرسة",
+      "word": "مُدَرِّسَةٌ",
+      "translation": "Teacher (female)",
+      "singular": "مُدَرِّسَةٌ",
+      "plural": "مُدَرِّسَاتٌ"
+    },
+    {
+      "id": "معلم",
+      "word": "مُعَلِّمٌ",
+      "translation": "Teacher (male)",
+      "singular": "مُعَلِّمٌ",
+      "plural": "مُعَلِّمُونَ"
+    },
+    {
+      "id": "مكتبة",
+      "word": "مَكْتَبَةٌ",
+      "translation": "Library",
+      "singular": "مَكْتَبَةٌ",
+      "plural": "مَكْتَبَاتٌ"
+    },
+    {
+      "id": "مواد دراسية",
+      "word": "مَوَادُّ دِرَاسِيَّةٌ",
+      "translation": "Study subjects",
+      "singular": "مَادَّةٌ دِرَاسِيَّةٌ",
+      "plural": "مَوَادُّ دِرَاسِيَّةٌ"
+    },
+    {
+      "id": "وقت",
+      "word": "وَقْتٌ",
+      "translation": "Time",
+      "singular": "وَقْتٌ",
+      "plural": "أَوْقَاتٌ"
+    },
+    {
+      "id": "يوم دراسي",
+      "word": "يَوْمٌ دِرَاسِيٌّ",
+      "translation": "School day",
+      "singular": "يَوْمٌ دِرَاسِيٌّ",
+      "plural": "أَيَّامٌ دِرَاسِيَّةٌ"
+    }
+  ],
+  "verbs": [
+    {
+      "id": "انتهى",
+      "word": "انْتَهَى / يَنْتَهِي",
+      "translation": "To finish / To end",
+      "past": "انْتَهَى",
+      "present": "يَنْتَهِي",
+      "order": "اِنْتَهِ",
+      "masdar": "اِنْتِهَاءٌ"
+    },
+    {
+      "id": "بدأ",
+      "word": "بَدَأَ / يَبْدَأُ",
+      "translation": "To begin / To start",
+      "past": "بَدَأَ",
+      "present": "يَبْدَأُ",
+      "order": "اِبْدَأْ",
+      "masdar": "بَدْءٌ"
+    },
+    {
+      "id": "جاء",
+      "word": "جَاءَ / يَجِيءُ",
+      "translation": "To come",
+      "past": "جَاءَ",
+      "present": "يَجِيءُ",
+      "order": "جِئْ",
+      "masdar": "مَجِيءٌ"
+    },
+    {
+      "id": "درس",
+      "word": "دَرَسَ / يَدْرُسُ",
+      "translation": "To study",
+      "past": "دَرَسَ",
+      "present": "يَدْرُسُ",
+      "order": "اُدْرُسْ",
+      "masdar": "دِرَاسَةٌ"
+    },
+    {
+      "id": "كان",
+      "word": "كَانَ / يَكُونُ",
+      "translation": "To be",
+      "past": "كَانَ",
+      "present": "يَكُونُ",
+      "order": "كُنْ",
+      "masdar": "كَوْنٌ"
+    },
+    {
+      "id": "كتب",
+      "word": "كَتَبَ / يَكْتُبُ",
+      "translation": "To write",
+      "past": "كَتَبَ",
+      "present": "يَكْتُبُ",
+      "order": "اُكْتُبْ",
+      "masdar": "كِتَابَةٌ"
+    },
+    {
+      "id": "نظر",
+      "word": "نَظَرَ / يَنْظُرُ",
+      "translation": "To look",
+      "past": "نَظَرَ",
+      "present": "يَنْظُرُ",
+      "order": "اُنْظُرْ",
+      "masdar": "نَظَرٌ"
+    }
+  ],
+  "particles": []
+}

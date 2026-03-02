@@ -1,0 +1,331 @@
+{
+  "nouns": [
+    {
+      "id": "اثنان",
+      "word": "اِثْنَانِ",
+      "translation": "Two",
+      "singular": "اِثْنَانِ",
+      "plural": "N/A"
+    },
+    {
+      "id": "أخ",
+      "word": "أَخٌ",
+      "translation": "Brother",
+      "singular": "أَخٌ",
+      "plural": "إِخْوَةٌ"
+    },
+    {
+      "id": "أخت",
+      "word": "أُخْتٌ",
+      "translation": "Sister",
+      "singular": "أُخْتٌ",
+      "plural": "أَخَوَاتٌ"
+    },
+    {
+      "id": "أربعة",
+      "word": "أَرْبَعَةٌ",
+      "translation": "Four",
+      "singular": "أَرْبَعَةٌ",
+      "plural": "N/A"
+    },
+    {
+      "id": "اسم",
+      "word": "اِسْمٌ",
+      "translation": "Name",
+      "singular": "اِسْمٌ",
+      "plural": "أَسْمَاءٌ"
+    },
+    {
+      "id": "الله",
+      "word": "الله",
+      "translation": "Allah / God",
+      "singular": "اللهُ",
+      "plural": "N/A"
+    },
+    {
+      "id": "أنا",
+      "word": "أَنَا",
+      "translation": "I",
+      "singular": "أَنَا",
+      "plural": "نَحْنُ"
+    },
+    {
+      "id": "أنت_مذكر",
+      "word": "أَنْتَ",
+      "translation": "You (singular male)",
+      "singular": "أَنْتَ",
+      "plural": "أَنْتُمْ"
+    },
+    {
+      "id": "أنت_مؤنث",
+      "word": "أَنْتِ",
+      "translation": "You (singular female)",
+      "singular": "أَنْتِ",
+      "plural": "أَنْتُنَّ"
+    },
+    {
+      "id": "أهلا_وسهلا",
+      "word": "أَهْلاً وَسَهْلاً",
+      "translation": "Welcome",
+      "singular": "أَهْلاً وَسَهْلاً",
+      "plural": "N/A"
+    },
+    {
+      "id": "باكستاني",
+      "word": "بَاكِسْتَانِيٌّ",
+      "translation": "Pakistani (male)",
+      "singular": "بَاكِسْتَانِيٌّ",
+      "plural": "بَاكِسْتَانِيُّونَ"
+    },
+    {
+      "id": "بخير",
+      "word": "بِخَيْرٍ",
+      "translation": "Fine / Well",
+      "singular": "بِخَيْرٍ",
+      "plural": "N/A"
+    },
+    {
+      "id": "ثلاثة",
+      "word": "ثَلَاثَةٌ",
+      "translation": "Three",
+      "singular": "ثَلَاثَةٌ",
+      "plural": "N/A"
+    },
+    {
+      "id": "جنسية",
+      "word": "جِنْسِيَّةٌ",
+      "translation": "Nationality",
+      "singular": "جِنْسِيَّةٌ",
+      "plural": "جِنْسِيَّاتٌ"
+    },
+    {
+      "id": "الحمد_لله",
+      "word": "الحَمْدُ لله",
+      "translation": "Praise be to Allah",
+      "singular": "الحَمْدُ للهِ",
+      "plural": "N/A"
+    },
+    {
+      "id": "خمسة",
+      "word": "خَمْسَةٌ",
+      "translation": "Five",
+      "singular": "خَمْسَةٌ",
+      "plural": "N/A"
+    },
+    {
+      "id": "السلام_عليكم",
+      "word": "السَّلَامُ عَلَيْكُمْ",
+      "translation": "Peace be upon you",
+      "singular": "السَّلَامُ عَلَيْكُمْ",
+      "plural": "N/A"
+    },
+    {
+      "id": "صديق",
+      "word": "صَدِيقٌ",
+      "translation": "Friend (male)",
+      "singular": "صَدِيقٌ",
+      "plural": "أَصْدِقَاءُ"
+    },
+    {
+      "id": "صديقة",
+      "word": "صَدِيقَةٌ",
+      "translation": "Friend (female)",
+      "singular": "صَدِيقَةٌ",
+      "plural": "صَدِيقَاتٌ"
+    },
+    {
+      "id": "طالبة",
+      "word": "طَالِبَةٌ",
+      "translation": "Student (female)",
+      "singular": "طَالِبَةٌ",
+      "plural": "طَالِبَاتٌ"
+    },
+    {
+      "id": "طبيبة",
+      "word": "طَبِيبَةٌ",
+      "translation": "Doctor (female)",
+      "singular": "طَبِيبَةٌ",
+      "plural": "طَبِيبَاتٌ"
+    },
+    {
+      "id": "ك_المخاطب",
+      "word": "كَ ( المُخَاطَب )",
+      "translation": "Your (attached pronoun, singular male)",
+      "singular": "كَ",
+      "plural": "كُمْ"
+    },
+    {
+      "id": "ك_المخاطبة",
+      "word": "كِ ( المُخَاطَبَة )",
+      "translation": "Your (attached pronoun, singular female)",
+      "singular": "كِ",
+      "plural": "كُنَّ"
+    },
+    {
+      "id": "كيف_حالك_مذكر",
+      "word": "كَيْفَ حَالُكَ",
+      "translation": "How are you? (male)",
+      "singular": "كَيْفَ حَالُكَ",
+      "plural": "N/A"
+    },
+    {
+      "id": "كيف_حالك_مؤنث",
+      "word": "كَيْفَ حَالُكِ",
+      "translation": "How are you? (female)",
+      "singular": "كَيْفَ حَالُكِ",
+      "plural": "N/A"
+    },
+    {
+      "id": "ما",
+      "word": "مَا ؟",
+      "translation": "What?",
+      "singular": "مَا",
+      "plural": "N/A"
+    },
+    {
+      "id": "ما_اسمك_مذكر",
+      "word": "مَا اسْمُكَ ؟",
+      "translation": "What is your name? (male)",
+      "singular": "مَا اسْمُكَ",
+      "plural": "N/A"
+    },
+    {
+      "id": "ما_اسمك_مؤنث",
+      "word": "مَا اسْمُكِ ؟",
+      "translation": "What is your name? (female)",
+      "singular": "مَا اسْمُكِ",
+      "plural": "N/A"
+    },
+    {
+      "id": "ما_جنسيتك_مذكر",
+      "word": "مَا جِنْسِيَّتُكَ ؟",
+      "translation": "What is your nationality? (male)",
+      "singular": "مَا جِنْسِيَّتُكَ",
+      "plural": "N/A"
+    },
+    {
+      "id": "ما_جنسيتك_مؤنث",
+      "word": "مَا جِنْسِيَّتُكِ ؟",
+      "translation": "What is your nationality? (female)",
+      "singular": "مَا جِنْسِيَّتُكِ",
+      "plural": "N/A"
+    },
+    {
+      "id": "مدرس",
+      "word": "مُدَرِّسٌ",
+      "translation": "Teacher (male)",
+      "singular": "مُدَرِّسٌ",
+      "plural": "مُدَرِّسُونَ"
+    },
+    {
+      "id": "مع_السلامة",
+      "word": "مَعَ السَّلَامَةِ",
+      "translation": "Goodbye",
+      "singular": "مَعَ السَّلَامَةِ",
+      "plural": "N/A"
+    },
+    {
+      "id": "من_أين",
+      "word": "مِنْ أَيْنَ؟",
+      "translation": "From where?",
+      "singular": "مِنْ أَيْنَ",
+      "plural": "N/A"
+    },
+    {
+      "id": "مهندس",
+      "word": "مُهَنْدِسٌ",
+      "translation": "Engineer (male)",
+      "singular": "مُهَنْدِسٌ",
+      "plural": "مُهَنْدِسُونَ"
+    },
+    {
+      "id": "هذا",
+      "word": "هَذَا",
+      "translation": "This (male)",
+      "singular": "هَذَا",
+      "plural": "هَؤُلَاءِ"
+    },
+    {
+      "id": "هذه",
+      "word": "هَذِهِ",
+      "translation": "This (female)",
+      "singular": "هَذِهِ",
+      "plural": "هَؤُلَاءِ"
+    },
+    {
+      "id": "هو",
+      "word": "هُوَ",
+      "translation": "He / It",
+      "singular": "هُوَ",
+      "plural": "هُمْ"
+    },
+    {
+      "id": "هي",
+      "word": "هِيَ",
+      "translation": "She / It",
+      "singular": "هِيَ",
+      "plural": "هُنَّ"
+    },
+    {
+      "id": "واحد",
+      "word": "وَاحِدٌ",
+      "translation": "One",
+      "singular": "وَاحِدٌ",
+      "plural": "N/A"
+    },
+    {
+      "id": "وعليكم_السلام",
+      "word": "وَعَلَيْكُمُ السَّلَام",
+      "translation": "And upon you be peace",
+      "singular": "وَعَلَيْكُمُ السَّلَام",
+      "plural": "N/A"
+    },
+    {
+      "id": "ي_ياء_المتكلم",
+      "word": "ي (يَاءُ المُتَكَلِّم)",
+      "translation": "My (attached pronoun)",
+      "singular": "ي",
+      "plural": "نَا"
+    },
+    {
+      "id": "ي_ياء_المخاطبة",
+      "word": "ي (يَاءُ المُخَاطَبَةِ)",
+      "translation": "You (attached pronoun for female in verbs)",
+      "singular": "ي",
+      "plural": "N/A"
+    }
+  ],
+  "verbs": [],
+  "particles": [
+    {
+      "id": "ل_حرف_جر",
+      "word": "لِـ ( حَرْفُ جَرٍّ )",
+      "translation": "For / To"
+    },
+    {
+      "id": "من",
+      "word": "مِنْ",
+      "translation": "From"
+    },
+    {
+      "id": "نعم",
+      "word": "نَعَمْ",
+      "translation": "Yes"
+    },
+    {
+      "id": "هل",
+      "word": "هَلْ ؟",
+      "translation": "Is / Are / Do / Does (Interrogative particle)"
+    },
+    {
+      "id": "و_العطف",
+      "word": "وَ ( العَطْف )",
+      "translation": "And"
+    },
+    {
+      "id": "ي_ياء_النسبة",
+      "word": "ي (يَاءُ النِّسْبَةِ)",
+      "translation": "Suffix for nationality/relation (Nisbah)"
+    }
+  ]
+}

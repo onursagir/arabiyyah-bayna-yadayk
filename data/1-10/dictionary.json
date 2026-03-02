@@ -1,0 +1,310 @@
+{
+  "nouns": [
+    {
+      "id": "امام",
+      "word": "أَمَامَ",
+      "translation": "In front of",
+      "singular": "أَمَامَ",
+      "plural": null
+    },
+    {
+      "id": "بارد",
+      "word": "بَارِدٌ",
+      "translation": "Cold (adjective)",
+      "singular": "بَارِدٌ",
+      "plural": "بَارِدُونَ"
+    },
+    {
+      "id": "البر",
+      "word": "البَرُّ",
+      "translation": "The land / The mainland",
+      "singular": "البَرُّ",
+      "plural": "البُرُورُ"
+    },
+    {
+      "id": "برد",
+      "word": "بَرْدٌ",
+      "translation": "Coldness",
+      "singular": "بَرْدٌ",
+      "plural": "بُرُودٌ"
+    },
+    {
+      "id": "تحت",
+      "word": "تَحْتَ",
+      "translation": "Under",
+      "singular": "تَحْتَ",
+      "plural": null
+    },
+    {
+      "id": "تحت الصفر",
+      "word": "تَحْتَ الصِّفْرِ",
+      "translation": "Below zero",
+      "singular": "تَحْتَ الصِّفْرِ",
+      "plural": null
+    },
+    {
+      "id": "الجو الطقس",
+      "word": "الجَوُّ ( الطَّقْسُ )",
+      "translation": "The weather",
+      "singular": "الجَوُّ",
+      "plural": "الأَجْوَاءُ"
+    },
+    {
+      "id": "حار",
+      "word": "حَارٌّ",
+      "translation": "Hot (adjective)",
+      "singular": "حَارٌّ",
+      "plural": "حَارُّونَ"
+    },
+    {
+      "id": "حر",
+      "word": "حَرٌّ",
+      "translation": "Heat",
+      "singular": "حَرٌّ",
+      "plural": "حُرُورٌ"
+    },
+    {
+      "id": "خارج",
+      "word": "خَارِجَ",
+      "translation": "Outside",
+      "singular": "خَارِجٌ",
+      "plural": null
+    },
+    {
+      "id": "خلف",
+      "word": "خَلْفَ",
+      "translation": "Behind",
+      "singular": "خَلْفَ",
+      "plural": null
+    },
+    {
+      "id": "خيمة",
+      "word": "خَيْمَةٌ",
+      "translation": "Tent",
+      "singular": "خَيْمَةٌ",
+      "plural": "خِيَامٌ"
+    },
+    {
+      "id": "دافئ",
+      "word": "دَافِئٌ",
+      "translation": "Warm",
+      "singular": "دَافِئٌ",
+      "plural": "دَافِئُونَ"
+    },
+    {
+      "id": "درجة الحرارة",
+      "word": "دَرَجَةُ الحَرَارَةِ",
+      "translation": "Temperature",
+      "singular": "دَرَجَةُ الحَرَارَةِ",
+      "plural": "دَرَجَاتُ الحَرَارَةِ"
+    },
+    {
+      "id": "سماء",
+      "word": "سَمَاءٌ",
+      "translation": "Sky",
+      "singular": "سَمَاءٌ",
+      "plural": "سَمَاوَاتٌ"
+    },
+    {
+      "id": "سوق",
+      "word": "سُوقٌ",
+      "translation": "Market",
+      "singular": "سُوقٌ",
+      "plural": "أَسْوَاقٌ"
+    },
+    {
+      "id": "شاطئ",
+      "word": "شَاطِئٌ",
+      "translation": "Beach",
+      "singular": "شَاطِئٌ",
+      "plural": "شَوَاطِئُ"
+    },
+    {
+      "id": "شتاء",
+      "word": "شِتَاءٌ",
+      "translation": "Winter",
+      "singular": "شِتَاءٌ",
+      "plural": "أَشْتِيَةٌ"
+    },
+    {
+      "id": "شمال",
+      "word": "شِمَالٌ",
+      "translation": "North",
+      "singular": "شِمَالٌ",
+      "plural": "شَمَائِلُ"
+    },
+    {
+      "id": "صفر",
+      "word": "صِفْرٌ",
+      "translation": "Zero",
+      "singular": "صِفْرٌ",
+      "plural": "أَصْفَارٌ"
+    },
+    {
+      "id": "صيف",
+      "word": "صَيْفٌ",
+      "translation": "Summer",
+      "singular": "صَيْفٌ",
+      "plural": "أَصْيَافٌ"
+    },
+    {
+      "id": "عطلة الاسبوع",
+      "word": "عُطْلَةُ الأُسْبُوعِ",
+      "translation": "Weekend",
+      "singular": "عُطْلَةُ الأُسْبُوعِ",
+      "plural": "عُطَلُ الأُسْبُوعِ"
+    },
+    {
+      "id": "غدا",
+      "word": "غَداً",
+      "translation": "Tomorrow",
+      "singular": "غَدٌ",
+      "plural": null
+    },
+    {
+      "id": "فصل الخريف",
+      "word": "فَصْلُ الخَرِيفِ",
+      "translation": "Autumn season",
+      "singular": "فَصْلُ الخَرِيفِ",
+      "plural": "فُصُولُ الخَرِيفِ"
+    },
+    {
+      "id": "فصل الربيع",
+      "word": "فَصْلُ الرَّبِيعِ",
+      "translation": "Spring season",
+      "singular": "فَصْلُ الرَّبِيعِ",
+      "plural": "فُصُولُ الرَّبِيعِ"
+    },
+    {
+      "id": "فصل الشتاء",
+      "word": "فَصْلُ الشِّتَاءِ",
+      "translation": "Winter season",
+      "singular": "فَصْلُ الشِّتَاءِ",
+      "plural": "فُصُولُ الشِّتَاءِ"
+    },
+    {
+      "id": "فوق",
+      "word": "فَوْقَ",
+      "translation": "Above",
+      "singular": "فَوْقَ",
+      "plural": null
+    },
+    {
+      "id": "ليلة",
+      "word": "لَيْلَةَ",
+      "translation": "Night",
+      "singular": "لَيْلَةٌ",
+      "plural": "لَيَالٍ"
+    },
+    {
+      "id": "مبتل",
+      "word": "مُبْتَلٌّ",
+      "translation": "Wet",
+      "singular": "مُبْتَلٌّ",
+      "plural": "مُبْتَلُّونَ"
+    },
+    {
+      "id": "مظلة",
+      "word": "مِظَلَّةٌ",
+      "translation": "Umbrella",
+      "singular": "مِظَلَّةٌ",
+      "plural": "مِظَلَّاتٌ"
+    },
+    {
+      "id": "معتدل",
+      "word": "مُعْتَدِلٌ",
+      "translation": "Moderate",
+      "singular": "مُعْتَدِلٌ",
+      "plural": "مُعْتَدِلُونَ"
+    },
+    {
+      "id": "يمين",
+      "word": "يَمِينٌ",
+      "translation": "Right",
+      "singular": "يَمِينٌ",
+      "plural": "أَيْمَانٌ"
+    }
+  ],
+  "verbs": [
+    {
+      "id": "احضر",
+      "word": "أَحْضَرَ / يُحْضِرُ",
+      "translation": "To bring",
+      "past": "أَحْضَرَ",
+      "present": "يُحْضِرُ",
+      "order": "أَحْضِرْ",
+      "masdar": "إِحْضَارٌ"
+    },
+    {
+      "id": "امطر",
+      "word": "أَمْطَرَ / تُمْطِرُ",
+      "translation": "To rain",
+      "past": "أَمْطَرَ",
+      "present": "تُمْطِرُ",
+      "order": "أَمْطِرْ",
+      "masdar": "إِمْطَارٌ"
+    },
+    {
+      "id": "بقي",
+      "word": "بَقِيَ / يَبْقَى",
+      "translation": "To remain",
+      "past": "بَقِيَ",
+      "present": "يَبْقَى",
+      "order": "اِبْقَ",
+      "masdar": "بَقَاءٌ"
+    },
+    {
+      "id": "ترك",
+      "word": "تَرَكَ / يَتْرُكُ",
+      "translation": "To leave",
+      "past": "تَرَكَ",
+      "present": "يَتْرُكُ",
+      "order": "اُتْرُكْ",
+      "masdar": "تَرْكٌ"
+    },
+    {
+      "id": "تكلم",
+      "word": "تَكَلَّمَ / يَتَكَلَّمُ",
+      "translation": "To speak",
+      "past": "تَكَلَّمَ",
+      "present": "يَتَكَلَّمُ",
+      "order": "تَكَلَّمْ",
+      "masdar": "تَكَلُّمٌ"
+    },
+    {
+      "id": "حضر",
+      "word": "حَضَرَ / يَحْضُرُ",
+      "translation": "To attend",
+      "past": "حَضَرَ",
+      "present": "يَحْضُرُ",
+      "order": "اُحْضُرْ",
+      "masdar": "حُضُورٌ"
+    },
+    {
+      "id": "قضى",
+      "word": "قَضَى / يَقْضِي",
+      "translation": "To spend (time)",
+      "past": "قَضَى",
+      "present": "يَقْضِي",
+      "order": "اِقْضِ",
+      "masdar": "قَضَاءٌ"
+    }
+  ],
+  "particles": [
+    {
+      "id": "بارك الله فيك",
+      "word": "بَارَكَ اللَّهُ فِيكَ",
+      "translation": "May Allah bless you"
+    },
+    {
+      "id": "في الخارج",
+      "word": "فِي الخَارِجِ",
+      "translation": "Outside"
+    },
+    {
+      "id": "كيف",
+      "word": "كَيْفَ ؟",
+      "translation": "How?"
+    }
+  ]
+}

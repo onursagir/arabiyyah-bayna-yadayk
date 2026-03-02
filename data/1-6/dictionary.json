@@ -1,0 +1,258 @@
+{
+  "nouns": [
+    {
+      "id": "اسف",
+      "word": "آسِفٌ",
+      "translation": "Sorry",
+      "singular": "آسِفٌ",
+      "plural": "آسِفُونَ"
+    },
+    {
+      "id": "افضل",
+      "word": "أَفْضَلُ",
+      "translation": "Better / Best",
+      "singular": "أَفْضَلُ",
+      "plural": "أَفَاضِلُ"
+    },
+    {
+      "id": "بعيد",
+      "word": "بَعِيدٌ",
+      "translation": "Far",
+      "singular": "بَعِيدٌ",
+      "plural": "بِعَادٌ"
+    },
+    {
+      "id": "تاسع",
+      "word": "تَاسِعٌ",
+      "translation": "Ninth",
+      "singular": "تَاسِعٌ",
+      "plural": "تَاسِعُونَ"
+    },
+    {
+      "id": "ثامن",
+      "word": "ثَامِنٌ",
+      "translation": "Eighth",
+      "singular": "ثَامِنٌ",
+      "plural": "ثَامِنُونَ"
+    },
+    {
+      "id": "ذاهب",
+      "word": "ذَاهِبٌ",
+      "translation": "Going",
+      "singular": "ذَاهِبٌ",
+      "plural": "ذَاهِبُونَ"
+    },
+    {
+      "id": "سابع",
+      "word": "سَابِعٌ",
+      "translation": "Seventh",
+      "singular": "سَابِعٌ",
+      "plural": "سَابِعُونَ"
+    },
+    {
+      "id": "سادس",
+      "word": "سَادِسٌ",
+      "translation": "Sixth",
+      "singular": "سَادِسٌ",
+      "plural": "سَادِسُونَ"
+    },
+    {
+      "id": "صحيح",
+      "word": "صَحِيحٌ",
+      "translation": "Correct / True",
+      "singular": "صَحِيحٌ",
+      "plural": "صِحَاحٌ"
+    },
+    {
+      "id": "صلوات",
+      "word": "صَلَوَاتٌ",
+      "translation": "Prayers",
+      "singular": "صَلَاةٌ",
+      "plural": "صَلَوَاتٌ"
+    },
+    {
+      "id": "طائرة",
+      "word": "طَائِرَةٌ",
+      "translation": "Airplane",
+      "singular": "طَائِرَةٌ",
+      "plural": "طَائِرَاتٌ"
+    },
+    {
+      "id": "الظهر",
+      "word": "الظُّهْرُ",
+      "translation": "Noon / Dhuhr prayer",
+      "singular": "الظُّهْرُ",
+      "plural": "أَظْهَارٌ"
+    },
+    {
+      "id": "عاشر",
+      "word": "عَاشِرٌ",
+      "translation": "Tenth",
+      "singular": "عَاشِرٌ",
+      "plural": "عَاشِرُونَ"
+    },
+    {
+      "id": "العشاء",
+      "word": "العِشَاءُ",
+      "translation": "Evening / Isha prayer",
+      "singular": "العِشَاءُ",
+      "plural": "أَعْشِيَةٌ"
+    },
+    {
+      "id": "فكرة طيبة",
+      "word": "فِكْرَةٌ طَيِّبَةٌ",
+      "translation": "Good idea",
+      "singular": "فِكْرَةٌ طَيِّبَةٌ",
+      "plural": "أَفْكَارٌ طَيِّبَةٌ"
+    },
+    {
+      "id": "قريب",
+      "word": "قَرِيبٌ",
+      "translation": "Near / Close",
+      "singular": "قَرِيبٌ",
+      "plural": "أَقْرِبَاءُ"
+    },
+    {
+      "id": "كسلان",
+      "word": "كَسْلَانُ",
+      "translation": "Lazy",
+      "singular": "كَسْلَانُ",
+      "plural": "كُسَالَى"
+    },
+    {
+      "id": "ليل",
+      "word": "لَيْلٌ",
+      "translation": "Night",
+      "singular": "لَيْلٌ",
+      "plural": "لَيَالٍ"
+    },
+    {
+      "id": "المدينة المنورة",
+      "word": "المَدِينَةُ المُنَوَّرَةُ",
+      "translation": "Medina (The Radiant City)",
+      "singular": "المَدِينَةُ المُنَوَّرَةُ",
+      "plural": "المُدُنُ المُنَوَّرَةُ"
+    },
+    {
+      "id": "مريض",
+      "word": "مَرِيضٌ",
+      "translation": "Sick / Patient",
+      "singular": "مَرِيضٌ",
+      "plural": "مَرْضَى"
+    },
+    {
+      "id": "المسجد الحرام",
+      "word": "المَسْجِدُ الحَرَامُ",
+      "translation": "The Sacred Mosque",
+      "singular": "المَسْجِدُ الحَرَامُ",
+      "plural": "المَسَاجِدُ الحَرَامُ"
+    },
+    {
+      "id": "المسجد النبوي",
+      "word": "المَسْجِدُ النَّبَوِيُّ",
+      "translation": "The Prophet's Mosque",
+      "singular": "المَسْجِدُ النَّبَوِيُّ",
+      "plural": "المَسَاجِدُ النَّبَوِيَّةُ"
+    },
+    {
+      "id": "المغرب",
+      "word": "المَغْرِبُ",
+      "translation": "Sunset / Maghrib prayer",
+      "singular": "المَغْرِبُ",
+      "plural": "مَغَارِبُ"
+    },
+    {
+      "id": "مكة",
+      "word": "مَكَّةُ",
+      "translation": "Mecca",
+      "singular": "مَكَّةُ",
+      "plural": "مَكَّاتٌ"
+    },
+    {
+      "id": "منبه",
+      "word": "مُنَبِّهٌ",
+      "translation": "Alarm clock",
+      "singular": "مُنَبِّهٌ",
+      "plural": "مُنَبِّهَاتٌ"
+    }
+  ],
+  "verbs": [
+    {
+      "id": "استطاع",
+      "word": "اسْتَطَاعَ",
+      "translation": "To be able",
+      "past": "اِسْتَطَاعَ",
+      "present": "يَسْتَطِيعُ",
+      "order": "اِسْتَطِعْ",
+      "masdar": "اِسْتِطَاعَةٌ"
+    },
+    {
+      "id": "انتظر",
+      "word": "اِنْتَظَرَ",
+      "translation": "To wait",
+      "past": "اِنْتَظَرَ",
+      "present": "يَنْتَظِرُ",
+      "order": "اِنْتَظِرْ",
+      "masdar": "اِنْتِظَارٌ"
+    },
+    {
+      "id": "سمع",
+      "word": "سَمِعَ",
+      "translation": "To hear",
+      "past": "سَمِعَ",
+      "present": "يَسْمَعُ",
+      "order": "اِسْمَعْ",
+      "masdar": "سَمَاعٌ"
+    },
+    {
+      "id": "عمل",
+      "word": "عَمِلَ",
+      "translation": "To work",
+      "past": "عَمِلَ",
+      "present": "يَعْمَلُ",
+      "order": "اِعْمَلْ",
+      "masdar": "عَمَلٌ"
+    },
+    {
+      "id": "وضع",
+      "word": "وَضَعَ",
+      "translation": "To put / To place",
+      "past": "وَضَعَ",
+      "present": "يَضَعُ",
+      "order": "ضَعْ",
+      "masdar": "وَضْعٌ"
+    }
+  ],
+  "particles": [
+    {
+      "id": "الى اين",
+      "word": "إِلَى أَيْنَ",
+      "translation": "To where"
+    },
+    {
+      "id": "ان شاء الله",
+      "word": "إِنْ شَاءَ الله",
+      "translation": "God willing"
+    },
+    {
+      "id": "بجانب",
+      "word": "بِجَانِبِ",
+      "translation": "Beside / Next to"
+    },
+    {
+      "id": "جزاك الله خيرا",
+      "word": "جَزَاكَ اللهُ خَيْراً",
+      "translation": "May Allah reward you with good"
+    },
+    {
+      "id": "ل",
+      "word": "لِـ",
+      "translation": "For / In order to (Particle of reasoning)"
+    },
+    {
+      "id": "مع",
+      "word": "مَعَ",
+      "translation": "With"
+    }
+  ]
+}

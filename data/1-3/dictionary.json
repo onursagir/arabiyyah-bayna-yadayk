@@ -1,0 +1,366 @@
+{
+  "nouns": [
+    {
+      "id": "اثاث",
+      "word": "أَثَاثٌ",
+      "translation": "Furniture",
+      "singular": "أَثَاثٌ",
+      "plural": "أَثَاثَاتٌ"
+    },
+    {
+      "id": "الاثنين",
+      "word": "الاِثْنَيْنِ",
+      "translation": "Monday",
+      "singular": "الاِثْنَيْنِ",
+      "plural": "الاِثْنَيْنَاتُ"
+    },
+    {
+      "id": "الاحد",
+      "word": "الأَحَدِ",
+      "translation": "Sunday",
+      "singular": "الأَحَدُ",
+      "plural": "الآحَادُ"
+    },
+    {
+      "id": "اخر",
+      "word": "آخَرُ",
+      "translation": "Another / Other (male)",
+      "singular": "آخَرُ",
+      "plural": "آخَرُونَ"
+    },
+    {
+      "id": "الاربعاء",
+      "word": "الأَرْبِعَاءِ",
+      "translation": "Wednesday",
+      "singular": "الأَرْبِعَاءُ",
+      "plural": "الأَرْبِعَاوَاتُ"
+    },
+    {
+      "id": "اريكة",
+      "word": "أَرِيكَةٌ",
+      "translation": "Sofa / Couch",
+      "singular": "أَرِيكَةٌ",
+      "plural": "أَرَائِكُ"
+    },
+    {
+      "id": "اي خدمة",
+      "word": "أَيَّ خِدْمَةٍ",
+      "translation": "Any service? / Can I help you?",
+      "singular": "أَيَّ خِدْمَةٍ",
+      "plural": "أَيَّ خَدَمَاتٍ"
+    },
+    {
+      "id": "بائع",
+      "word": "بَائِعٌ",
+      "translation": "Seller",
+      "singular": "بَائِعٌ",
+      "plural": "بَائِعُونَ"
+    },
+    {
+      "id": "باب",
+      "word": "بَابٌ",
+      "translation": "Door",
+      "singular": "بَابٌ",
+      "plural": "أَبْوَابٌ"
+    },
+    {
+      "id": "بعض",
+      "word": "بَعْضَ",
+      "translation": "Some",
+      "singular": "بَعْضٌ",
+      "plural": "أَبْعَاضٌ"
+    },
+    {
+      "id": "بيت",
+      "word": "بَيْتٌ",
+      "translation": "House",
+      "singular": "بَيْتٌ",
+      "plural": "بُيُوتٌ"
+    },
+    {
+      "id": "الثلاثاء",
+      "word": "الثُّلاثَاءِ",
+      "translation": "Tuesday",
+      "singular": "الثُّلاثَاءُ",
+      "plural": "الثُّلاثَاوَاتُ"
+    },
+    {
+      "id": "ثلاجة",
+      "word": "ثَلاجَةٌ",
+      "translation": "Refrigerator",
+      "singular": "ثَلاجَةٌ",
+      "plural": "ثَلاجَاتٌ"
+    },
+    {
+      "id": "جامعة",
+      "word": "جَامِعَةٌ",
+      "translation": "University",
+      "singular": "جَامِعَةٌ",
+      "plural": "جَامِعَاتٌ"
+    },
+    {
+      "id": "الجمعة",
+      "word": "الجُمُعَةِ",
+      "translation": "Friday",
+      "singular": "الجُمُعَةُ",
+      "plural": "الجُمُعَاتُ"
+    },
+    {
+      "id": "جميلة",
+      "word": "جَمِيلَةٌ",
+      "translation": "Beautiful (female)",
+      "singular": "جَمِيلَةٌ",
+      "plural": "جَمِيلَاتٌ"
+    },
+    {
+      "id": "حي",
+      "word": "حَيٌّ",
+      "translation": "Neighborhood",
+      "singular": "حَيٌّ",
+      "plural": "أَحْيَاءٌ"
+    },
+    {
+      "id": "خامس",
+      "word": "خَامِسٌ",
+      "translation": "Fifth",
+      "singular": "خَامِسٌ",
+      "plural": "خَوَامِسُ"
+    },
+    {
+      "id": "خمس",
+      "word": "خَمْسٌ",
+      "translation": "Five",
+      "singular": "خَمْسٌ",
+      "plural": "أَخْمَاسٌ"
+    },
+    {
+      "id": "الخميس",
+      "word": "الخَمِيسِ",
+      "translation": "Thursday",
+      "singular": "الخَمِيسُ",
+      "plural": "أَخْمِسَاءُ"
+    },
+    {
+      "id": "دور",
+      "word": "دَوْرٌ",
+      "translation": "Floor / Turn",
+      "singular": "دَوْرٌ",
+      "plural": "أَدْوَارٌ"
+    },
+    {
+      "id": "رقم",
+      "word": "رَقْمٌ",
+      "translation": "Number",
+      "singular": "رَقْمٌ",
+      "plural": "أَرْقَامٌ"
+    },
+    {
+      "id": "السبت",
+      "word": "السَّبْتِ",
+      "translation": "Saturday",
+      "singular": "السَّبْتُ",
+      "plural": "أَسْبَاتٌ"
+    },
+    {
+      "id": "ستارة",
+      "word": "سِتَارَةٌ",
+      "translation": "Curtain",
+      "singular": "سِتَارَةٌ",
+      "plural": "سَتَائِرُ"
+    },
+    {
+      "id": "سجادة",
+      "word": "سَجَّادَةٌ",
+      "translation": "Carpet / Rug",
+      "singular": "سَجَّادَةٌ",
+      "plural": "سَجَاجِيدُ"
+    },
+    {
+      "id": "سخان",
+      "word": "سَخَّانٌ",
+      "translation": "Water heater",
+      "singular": "سَخَّانٌ",
+      "plural": "سَخَّانَاتٌ"
+    },
+    {
+      "id": "سرير",
+      "word": "سَرِيرٌ",
+      "translation": "Bed",
+      "singular": "سَرِيرٌ",
+      "plural": "أَسِرَّةٌ"
+    },
+    {
+      "id": "شقة",
+      "word": "شِقَّةٌ",
+      "translation": "Apartment",
+      "singular": "شِقَّةٌ",
+      "plural": "شُقَقٌ"
+    },
+    {
+      "id": "شكرا",
+      "word": "شُكْراً",
+      "translation": "Thank you",
+      "singular": "شُكْرٌ",
+      "plural": "تَشَكُّرَاتٌ"
+    },
+    {
+      "id": "شيء",
+      "word": "شَيْءٌ",
+      "translation": "Thing",
+      "singular": "شَيْءٌ",
+      "plural": "أَشْيَاءُ"
+    },
+    {
+      "id": "غرف",
+      "word": "غُرَفٌ",
+      "translation": "Rooms",
+      "singular": "غُرْفَةٌ",
+      "plural": "غُرَفٌ"
+    },
+    {
+      "id": "غرفة جلوس",
+      "word": "غُرْفَةُ جُلُوسٍ",
+      "translation": "Sitting room / Living room",
+      "singular": "غُرْفَةُ جُلُوسٍ",
+      "plural": "غُرَفُ جُلُوسٍ"
+    },
+    {
+      "id": "غرفة نوم",
+      "word": "غُرْفَةُ نَوْمٍ",
+      "translation": "Bedroom",
+      "singular": "غُرْفَةُ نَوْمٍ",
+      "plural": "غُرَفُ نَوْمٍ"
+    },
+    {
+      "id": "فرن",
+      "word": "فُرْنٌ",
+      "translation": "Oven",
+      "singular": "فُرْنٌ",
+      "plural": "أَفْرَانٌ"
+    },
+    {
+      "id": "مؤجر",
+      "word": "مُؤَجِّرٌ",
+      "translation": "Landlord / Lessor",
+      "singular": "مُؤَجِّرٌ",
+      "plural": "مُؤَجِّرُونَ"
+    },
+    {
+      "id": "مرآة",
+      "word": "مِرْآةٌ",
+      "translation": "Mirror",
+      "singular": "مِرْآةٌ",
+      "plural": "مَرَايَا"
+    },
+    {
+      "id": "مستأجر",
+      "word": "مُسْتَأْجِرٌ",
+      "translation": "Tenant",
+      "singular": "مُسْتَأْجِرٌ",
+      "plural": "مُسْتَأْجِرُونَ"
+    },
+    {
+      "id": "مشاهدة",
+      "word": "مُشَاهَدَةٌ",
+      "translation": "Watching / Viewing",
+      "singular": "مُشَاهَدَةٌ",
+      "plural": "مُشَاهَدَاتٌ"
+    },
+    {
+      "id": "مشتري",
+      "word": "مُشْتَرِي",
+      "translation": "Buyer",
+      "singular": "مُشْتَرٍ",
+      "plural": "مُشْتَرُونَ"
+    },
+    {
+      "id": "مطار",
+      "word": "مَطَارٌ",
+      "translation": "Airport",
+      "singular": "مَطَارٌ",
+      "plural": "مَطَارَاتٌ"
+    },
+    {
+      "id": "مطبخ",
+      "word": "مَطْبَخٌ",
+      "translation": "Kitchen",
+      "singular": "مَطْبَخٌ",
+      "plural": "مَطَابِخُ"
+    }
+  ],
+  "verbs": [
+    {
+      "id": "اراد",
+      "word": "أَرَادَ",
+      "translation": "To want",
+      "past": "أَرَادَ",
+      "present": "يُرِيدُ",
+      "order": "أَرِدْ",
+      "masdar": "إِرَادَةٌ"
+    },
+    {
+      "id": "تفضل",
+      "word": "تَفَضَّلْ",
+      "translation": "To please come in / To go ahead",
+      "past": "تَفَضَّلَ",
+      "present": "يَتَفَضَّلُ",
+      "order": "تَفَضَّلْ",
+      "masdar": "تَفَضُّلٌ"
+    },
+    {
+      "id": "دخل",
+      "word": "دَخَلَ",
+      "translation": "To enter",
+      "past": "دَخَلَ",
+      "present": "يَدْخُلُ",
+      "order": "اُدْخُلْ",
+      "masdar": "دُخُولٌ"
+    },
+    {
+      "id": "سكن",
+      "word": "سَكَنَ",
+      "translation": "To live / To reside",
+      "past": "سَكَنَ",
+      "present": "يَسْكُنُ",
+      "order": "اُسْكُنْ",
+      "masdar": "سَكَنٌ"
+    }
+  ],
+  "particles": [
+    {
+      "id": "في اي",
+      "word": "فِي أَيِّ",
+      "translation": "In which?"
+    },
+    {
+      "id": "كم",
+      "word": "كَمْ",
+      "translation": "How much / How many?"
+    },
+    {
+      "id": "لا",
+      "word": "لا",
+      "translation": "No (answering)"
+    },
+    {
+      "id": "لدى",
+      "word": "لَدَى",
+      "translation": "At / With / To have"
+    },
+    {
+      "id": "ما",
+      "word": "مَا",
+      "translation": "Not (negating)"
+    },
+    {
+      "id": "ماذا",
+      "word": "مَاذَا",
+      "translation": "What?"
+    },
+    {
+      "id": "من فضلك",
+      "word": "مِنْ فَضْلِكَ",
+      "translation": "Please"
+    }
+  ]
+}

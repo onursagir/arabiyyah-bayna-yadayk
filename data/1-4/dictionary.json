@@ -1,0 +1,268 @@
+{
+  "nouns": [
+    {
+      "id": "اطباق",
+      "word": "أَطْبَاقٌ",
+      "translation": "Plates / Dishes",
+      "singular": "طَبَقٌ",
+      "plural": "أَطْبَاقٌ"
+    },
+    {
+      "id": "اول",
+      "word": "أَوَّلُ",
+      "translation": "First",
+      "singular": "أَوَّلُ",
+      "plural": "أَوَائِلُ"
+    },
+    {
+      "id": "ايضا",
+      "word": "أَيْضاً",
+      "translation": "Also / Too",
+      "singular": "أَيْضاً",
+      "plural": "-"
+    },
+    {
+      "id": "بعد",
+      "word": "بَعْدَ",
+      "translation": "After",
+      "singular": "بَعْدَ",
+      "plural": "-"
+    },
+    {
+      "id": "تلفاز",
+      "word": "تِلْفَازٌ",
+      "translation": "Television",
+      "singular": "تِلْفَازٌ",
+      "plural": "تَلَافِيزُ"
+    },
+    {
+      "id": "ثالث",
+      "word": "ثَالِثٌ",
+      "translation": "Third",
+      "singular": "ثَالِثٌ",
+      "plural": "ثَوَالِثُ"
+    },
+    {
+      "id": "ثاني",
+      "word": "ثَانِي",
+      "translation": "Second",
+      "singular": "ثَانٍ",
+      "plural": "ثَوَانٍ"
+    },
+    {
+      "id": "حافلة",
+      "word": "حَافِلَةٌ",
+      "translation": "Bus",
+      "singular": "حَافِلَةٌ",
+      "plural": "حَافِلَاتٌ"
+    },
+    {
+      "id": "رابع",
+      "word": "رَابِعٌ",
+      "translation": "Fourth",
+      "singular": "رَابِعٌ",
+      "plural": "رَوَابِعُ"
+    },
+    {
+      "id": "سابعة",
+      "word": "سَابِعَةٌ",
+      "translation": "Seventh (feminine)",
+      "singular": "سَابِعَةٌ",
+      "plural": "سَوَابِعُ"
+    },
+    {
+      "id": "الساعة",
+      "word": "السَّاعَةُ",
+      "translation": "The hour / The clock / The watch",
+      "singular": "السَّاعَةُ",
+      "plural": "السَّاعَاتُ"
+    },
+    {
+      "id": "سيارة",
+      "word": "سَيَّارَةٌ",
+      "translation": "Car",
+      "singular": "سَيَّارَةٌ",
+      "plural": "سَيَّارَاتٌ"
+    },
+    {
+      "id": "صباح",
+      "word": "صَبَاحٌ",
+      "translation": "Morning",
+      "singular": "صَبَاحٌ",
+      "plural": "أَصْبَاحٌ"
+    },
+    {
+      "id": "صحيفة",
+      "word": "صَحِيفَةٌ",
+      "translation": "Newspaper",
+      "singular": "صَحِيفَةٌ",
+      "plural": "صُحُفٌ"
+    },
+    {
+      "id": "الصلاة",
+      "word": "الصَّلَاةُ",
+      "translation": "The prayer",
+      "singular": "الصَّلَاةُ",
+      "plural": "الصَّلَوَاتُ"
+    },
+    {
+      "id": "كبير",
+      "word": "كَبِيرٌ",
+      "translation": "Big / Large",
+      "singular": "كَبِيرٌ",
+      "plural": "كِبَارٌ"
+    },
+    {
+      "id": "كتاب",
+      "word": "كِتَابٌ",
+      "translation": "Book",
+      "singular": "كِتَابٌ",
+      "plural": "كُتُبٌ"
+    },
+    {
+      "id": "مبكرا",
+      "word": "مُبَكِّراً",
+      "translation": "Early",
+      "singular": "مُبَكِّرٌ",
+      "plural": "مُبَكِّرُونَ"
+    },
+    {
+      "id": "متاخرا",
+      "word": "مُتَأَخِّراً",
+      "translation": "Late",
+      "singular": "مُتَأَخِّرٌ",
+      "plural": "مُتَأَخِّرُونَ"
+    },
+    {
+      "id": "متى",
+      "word": "مَتَى",
+      "translation": "When",
+      "singular": "مَتَى",
+      "plural": "-"
+    },
+    {
+      "id": "مدرسة",
+      "word": "مَدْرَسَةٌ",
+      "translation": "School",
+      "singular": "مَدْرَسَةٌ",
+      "plural": "مَدَارِسُ"
+    },
+    {
+      "id": "ملابس",
+      "word": "مَلَابِسُ",
+      "translation": "Clothes",
+      "singular": "مَلْبَسٌ",
+      "plural": "مَلَابِسُ"
+    },
+    {
+      "id": "يوم عطلة",
+      "word": "يَوْمُ عُطْلَةٍ",
+      "translation": "Holiday / Day off",
+      "singular": "يَوْمُ عُطْلَةٍ",
+      "plural": "أَيَّامُ عُطْلَةٍ"
+    },
+    {
+      "id": "يوم عمل",
+      "word": "يَوْمُ عَمَلٍ",
+      "translation": "Workday",
+      "singular": "يَوْمُ عَمَلٍ",
+      "plural": "أَيَّامُ عَمَلٍ"
+    }
+  ],
+  "verbs": [
+    {
+      "id": "استيقظ",
+      "word": "اِسْتَيْقَظَ",
+      "translation": "To wake up",
+      "past": "اِسْتَيْقَظَ",
+      "present": "يَسْتَيْقِظُ",
+      "order": "اِسْتَيْقِظْ",
+      "masdar": "اِسْتِيقَاظٌ"
+    },
+    {
+      "id": "ذهب",
+      "word": "ذَهَبَ",
+      "translation": "To go",
+      "past": "ذَهَبَ",
+      "present": "يَذْهَبُ",
+      "order": "اِذْهَبْ",
+      "masdar": "ذَهَابٌ"
+    },
+    {
+      "id": "شاهد",
+      "word": "شَاهَدَ",
+      "translation": "To watch",
+      "past": "شَاهَدَ",
+      "present": "يُشَاهِدُ",
+      "order": "شَاهِدْ",
+      "masdar": "مُشَاهَدَةٌ"
+    },
+    {
+      "id": "غسل",
+      "word": "غَسَلَ",
+      "translation": "To wash",
+      "past": "غَسَلَ",
+      "present": "يَغْسِلُ",
+      "order": "اِغْسِلْ",
+      "masdar": "غَسْلٌ"
+    },
+    {
+      "id": "فعل",
+      "word": "فَعَلَ",
+      "translation": "To do",
+      "past": "فَعَلَ",
+      "present": "يَفْعَلُ",
+      "order": "اِفْعَلْ",
+      "masdar": "فِعْلٌ"
+    },
+    {
+      "id": "كنس",
+      "word": "كَنَسَ",
+      "translation": "To sweep",
+      "past": "كَنَسَ",
+      "present": "يَكْنُسُ",
+      "order": "اُكْنُسْ",
+      "masdar": "كَنْسٌ"
+    },
+    {
+      "id": "كوى",
+      "word": "كَوَى",
+      "translation": "To iron",
+      "past": "كَوَى",
+      "present": "يَكْوِي",
+      "order": "اِكْوِ",
+      "masdar": "كَيٌّ"
+    },
+    {
+      "id": "نام",
+      "word": "نَامَ",
+      "translation": "To sleep",
+      "past": "نَامَ",
+      "present": "يَنَامُ",
+      "order": "نَمْ",
+      "masdar": "نَوْمٌ"
+    }
+  ],
+  "particles": [
+    {
+      "id": "او",
+      "word": "أَوْ",
+      "translation": "Or"
+    },
+    {
+      "id": "ب",
+      "word": "بِـ",
+      "translation": "With / By / In"
+    },
+    {
+      "id": "س",
+      "word": "سَـ",
+      "translation": "Will (Future prefix)"
+    },
+    {
+      "id": "لا",
+      "word": "لَا",
+      "translation": "No / Not (Negation)"
+    }
+  ]
+}

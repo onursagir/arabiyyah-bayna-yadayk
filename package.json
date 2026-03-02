@@ -1,0 +1,27 @@
+{
+  "name": "arabiyah",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run src/cli.ts",
+    "extract": "bun run src/extract.ts",
+    "translate": "bun run src/translate.ts",
+    "export": "bun run src/export-anki.ts",
+    "list-models": "bun run src/utils/list-models.ts",
+    "format": "bunx @biomejs/biome format --write ./src",
+    "lint": "bunx @biomejs/biome check --write ./src"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.4",
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.0.1",
+    "@google/genai": "^1.43.0",
+    "picocolors": "^1.1.1"
+  }
+}
